@@ -108,7 +108,7 @@ function Requirements() {
               href="https://discord.gg/nxm9s2ANBU"
               className="bg-gatorblue-800 text-white px-6 py-3 rounded-lg text-2xl font-medium hover:bg-gatorblue-700 transition duration-300 flex flex-col items-center"
             >
-              Apply Now in Discord
+              Apply Now in Discord!
               <span className="text-sm text-gray-200 mt-2 text-center leading-tight font-normal">
                 Due in {timeLeft}!<br />
                 (by {formattedDeadline})

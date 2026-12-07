@@ -1,6 +1,6 @@
 const applicationWindow = {
-  opens: new Date("2026-04-17T16:00:00-04:00"),
-  closes: new Date("2026-05-01T23:59:59-04:00"),
+  opens: new Date("2026-12-06T22:25:00-05:00"),
+  closes: new Date("2027-01-05T23:59:59-05:00"),
 };
 const applicationSemester = () => {
   const month = applicationWindow.opens.getMonth() + 1; // getMonth() is zero-indexed

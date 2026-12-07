@@ -5,7 +5,7 @@ name: Probe SFTP reachability
 on:
   push:
     branches:
-      - test-sftp-probe
+      - editing-ci
 
 jobs:
   probe:

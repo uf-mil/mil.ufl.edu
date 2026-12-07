@@ -23,7 +23,7 @@ jobs:
   pre-commit:
     name: Run pre-commit
     runs-on:
-      group: mala-lab-pre-commit
+      group: ubuntu-latest
     steps:
       - name: Check out code from GitHub
         uses: actions/checkout@v4
